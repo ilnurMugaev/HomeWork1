@@ -8,8 +8,21 @@
 import SwiftUI
 
 struct CatalogView: View {
+    private let items: [Item] = ItemsRepository.all
+
     var body: some View {
-        Text("Список")
+        NavigationStack {
+            List(items) { item in
+                NavigationLink(value: item) {
+                    CatalogItemRow(item: item)
+                }
+            }
+            .navigationTitle("Список")
+            .navigationBarTitleDisplayMode(.inline)
+            .navigationDestination(for: Item.self) { item in
+                ItemDetailView(item: item)
+            }
+        }
     }
 }
 

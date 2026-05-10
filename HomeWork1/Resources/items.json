@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Apple",
+    "subtitle": "Компания",
+    "description": "Американская корпорация из Купертино, разрабатывает iPhone, Mac и iPad",
+    "iconName": "applelogo"
+  },
+  {
+    "id": 2,
+    "title": "Swift",
+    "subtitle": "Язык программирования",
+    "description": "Современный безопасный и быстрый язык от Apple для разработки приложений",
+    "iconName": "swift"
+  },
+  {
+    "id": 3,
+    "title": "SwiftUI",
+    "subtitle": "UI фреймворк",
+    "description": "Декларативный фреймворк для построения интерфейсов на всех платформах Apple",
+    "iconName": "square.stack.3d.up.fill"
+  },
+  {
+    "id": 4,
+    "title": "Xcode",
+    "subtitle": "IDE",
+    "description": "Среда разработки приложений для платформ Apple: iOS, macOS, watchOS, tvOS, visionOS",
+    "iconName": "hammer.fill"
+  },
+  {
+    "id": 5,
+    "title": "iOS",
+    "subtitle": "Операционная система",
+    "description": "Мобильная операционная система Apple, работает на iPhone и iPod touch",
+    "iconName": "iphone"
+  }
+]
