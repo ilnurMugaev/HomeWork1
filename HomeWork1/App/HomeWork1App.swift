@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct HomeWork1App: App {
+    @StateObject private var appState = AppState()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootTabView()
+                .environmentObject(appState)
         }
     }
 }
