@@ -8,10 +8,12 @@
 import SwiftUI
 
 struct CatalogView: View {
+    @EnvironmentObject private var appState: AppState
+    
     private let items: [Item] = ItemsRepository.all
-
+    
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $appState.catalogPath) {
             List(items) { item in
                 NavigationLink(value: item) {
                     CatalogItemRow(item: item)
@@ -28,4 +30,5 @@ struct CatalogView: View {
 
 #Preview {
     CatalogView()
+        .environmentObject(AppState())
 }
